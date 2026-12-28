@@ -8,7 +8,7 @@ Material zum Thema Grafikformate (Raster- und Vektorgrafik) für die gymnasiale 
 | 2 – Am Computer erleben | interaktive Werkzeuge | **Pixel-Labor** fertig, weitere geplant |
 | 3 – Verständnis prüfen | Online-Checks | geplant |
 
-Alles ist reines HTML/CSS/JavaScript ohne Build-Schritt und ohne externe Abhängigkeiten. Es läuft auf GitHub Pages, aber auch offline (Ordner herunterladen, `index.html` öffnen).
+Alles ist reines HTML/CSS/JavaScript ohne Build-Schritt und ohne externe Abhängigkeiten (ausser dem Aufrufzähler, siehe «Besucherstatistik»). Es läuft auf GitHub Pages, aber auch offline (Ordner herunterladen, `index.html` öffnen).
 
 ## Pixel-Labor (`pixel/`)
 
@@ -71,3 +71,9 @@ Link-Parameter (im Teil nach `#`):
 2. Den Inhalt dieses Ordners hochladen (oder `git push`).
 3. Im Repository unter **Settings → Pages** bei «Build and deployment» die Quelle **Deploy from a branch**, Branch `main`, Ordner `/ (root)` wählen.
 4. Nach ca. einer Minute ist die Seite unter `https://<benutzername>.github.io/grafikformate/` erreichbar, das Pixel-Labor unter `…/grafikformate/pixel/`.
+
+## Besucherstatistik
+
+[GoatCounter](https://www.goatcounter.com/) zählt die Aufrufe, ohne Cookies und ohne gespeicherte IP-Adressen (Zeile im `<head>` jeder Seite).
+Auswertung: <https://nksa.goatcounter.com> (Anmeldung nötig), dort nach `/grafikformate/` filtern. Lokale Vorschauen werden
+nicht gezählt. Das eigene Gerät nimmt man aus, indem man eine Seite einmal mit `#toggle-goatcounter` am Ende der Adresse aufruft.
